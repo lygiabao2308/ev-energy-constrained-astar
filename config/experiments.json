@@ -1,0 +1,34 @@
+{
+  "mssv": "2451000001",
+  "start_node": 0,
+  "goal_node": 24,
+  "map_spec": {
+    "num_nodes": 25,
+    "grid_size": 100.0,
+    "extra_edges": 18,
+    "num_charging_stations": 5,
+    "speed_units_per_min": 4.0,
+    "energy_per_unit_dist": 1.2,
+    "default_charge_rate_per_min": 2.5
+  },
+  "energy_limits": [
+    {
+      "name": "low_energy",
+      "description": "Giới hạn năng lượng thấp - buộc phải đi qua trạm sạc",
+      "max_energy": 35.0,
+      "initial_energy": 30.0
+    },
+    {
+      "name": "medium_energy",
+      "description": "Giới hạn năng lượng trung bình - cân nhắc sạc hoặc chọn đường tiết kiệm",
+      "max_energy": 60.0,
+      "initial_energy": 55.0
+    },
+    {
+      "name": "high_energy",
+      "description": "Giới hạn năng lượng cao - có thể đi thẳng hoặc sạc rất ít",
+      "max_energy": 100.0,
+      "initial_energy": 95.0
+    }
+  ]
+}
